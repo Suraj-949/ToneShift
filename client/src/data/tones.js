@@ -44,7 +44,7 @@ export const TONES = [
 ];
 
 export const LENGTH_OPTIONS = [
-  { id: "original", label: "Same length" },
-  { id: "shorter", label: "Make shorter" },
-  { id: "longer", label: "Make longer" },
+  { id: "shorter", label: "Shorter" },
+  { id: "medium", label: "Medium" },
+  { id: "longer", label: "Longer" },
 ];

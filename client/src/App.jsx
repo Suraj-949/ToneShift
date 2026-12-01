@@ -14,7 +14,7 @@ const PLACEHOLDER =
 function App() {
   const [text, setText] = useState("");
   const [tone, setTone] = useState("professional");
-  const [length, setLength] = useState("original");
+  const [length, setLength] = useState("medium");
   const [output, setOutput] = useState("");
   const [stats, setStats] = useState(null);
   const [loading, setLoading] = useState(false);
@@ -151,7 +151,7 @@ function App() {
             ToneShift — AI Text Transformer
           </p>
           <p className="text-xs text-slate-400">
-            Frontend preview · no login, no history stored
+            no login, no history stored
           </p>
         </div>
       </footer>

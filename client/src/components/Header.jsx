@@ -23,10 +23,6 @@ export default function Header() {
               ToneShift
             </span>
           </div>
-
-          <span className="hidden rounded-full border border-brand-200 bg-brand-50 px-3 py-1 text-xs font-medium text-brand-700 sm:inline-flex">
-            v1 · Frontend demo
-          </span>
         </div>
 
         {/* Hero copy */}
