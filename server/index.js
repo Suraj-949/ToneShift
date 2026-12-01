@@ -6,9 +6,16 @@ const transformRoutes = require('./routes/transform');
 
 const app = express();
 
+const allowedOrigins = [
+    'http://localhost:5173',
+    process.env.CORS_ORIGIN
+]
+
 // Middleware
 app.use(cors({
-    origin: 'http://localhost:5173' || CORS_ORIGIN
+    origin: allowedOrigins,
+    methods: ['GET', 'POST', 'OPTIONS'],
+    allowedHeaders: ['Content-Type']
 }));
 
 app.use(express.json());
