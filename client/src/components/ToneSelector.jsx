@@ -5,7 +5,9 @@ export default function ToneSelector({ value, onChange, disabled }) {
   return (
     <div>
       <div className="mb-3 flex items-baseline justify-between gap-3">
-        <h2 className="text-sm font-semibold text-slate-900">2 · Pick a tone</h2>
+        <h2 className="text-sm font-semibold text-slate-900">
+          2 · Pick a tone
+        </h2>
         <span className="text-xs text-slate-500">
           {TONES.find((t) => t.id === value)?.hint}
         </span>
@@ -14,7 +16,7 @@ export default function ToneSelector({ value, onChange, disabled }) {
       <div
         role="radiogroup"
         aria-label="Tone"
-        className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4"
+        className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-2"
       >
         {TONES.map((tone) => {
           const active = tone.id === value;
@@ -45,7 +47,7 @@ export default function ToneSelector({ value, onChange, disabled }) {
                 <Icon name={tone.icon} className="h-4 w-4" />
               </span>
               <span className="min-w-0">
-                <span className="block truncate text-sm font-medium text-slate-800">
+                <span className="block whitespace-normal break-words text-sm font-medium text-slate-800">
                   {tone.label}
                 </span>
               </span>
